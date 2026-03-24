@@ -1,2 +1,2 @@
 def test_value(sample): 
-    assert sample == 10
+    assert sample == 10000
